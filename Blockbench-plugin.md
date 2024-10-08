@@ -1,4 +1,3 @@
-## Blockbench plugin
 To help with the creation of hitboxes I have created a small blockbench plugin. For now the plugin can be found in this [repo](https://github.com/DarkPred/MoreHitboxes/blob/1.18.2/more_hitboxes.js).
 
 Once you have installed the plugin you first have to load a model with the bedrock or the GeckoLib format.
