@@ -38,7 +38,7 @@ If you were to export the hitboxes now, the position of the hitbox in game would
 ```
 There are however a lot of animations where this will not work out of the box because of the placement of the pivot point or the size of the box. For this reason, the next part will deal with adding an animation.
 
-## Add animation
+## Adding an animation
 First you will want to add a cube to the `_hitbox` bone that will help with the animation. To do this run `Tools -> Copy hitbox cube to bone`. This will create a copy attached to your new bone and rotate it correctly. Now all you must do is move the new cube until it overlaps the the old one. This cube will be your reference point while animating.
 
 Next find an animation where the new cube(red in the screenshot) does not follow the body part correctly, select its bone and run `Animation -> Create Hitbox Animation`. This will visually rotate the bone to match, how it would look ingame. This rotation has no effect on the actual hitbox in game, so you can leave it or remove it when done.
@@ -51,7 +51,7 @@ This example shows a drinking animation with updated positions.\
 This one shows a sleeping animation with a scaled head and body hitbox. These can look weird in blockbench but will look fine in game.\
 ![grafik](https://github.com/user-attachments/assets/a450703e-9f73-45b1-988c-058f4c06351b)
 
-## Export
+## Exporting
 
 To export the hitboxes run the `File -> Export -> Export Hitboxes`. The resulting file will look something like this and needs to be placed into `resources/data/modid/hitboxes`
 ```json
